@@ -28,7 +28,7 @@ Most stock screeners sort by price and revenue. A young drug company has no reve
 | [Verastem Oncology (VSTM)](https://newscience.ac/biotech-catalyst-calendar/verastem-oncology) | FDA decision on Avmapki Fakzynja Co-Pack (avutometinib and defactinib), February 7, 2027 | Into the first half of 2028 |  |
 | [Arcutis Biotherapeutics (ARQT)](https://newscience.ac/biotech-catalyst-calendar/arcutis-biotherapeutics) | FDA decision on Zoryve (roflumilast), February 23, 2027 | no time given |  |
 | [Cullinan Therapeutics (CGEM)](https://newscience.ac/biotech-catalyst-calendar/cullinan-therapeutics) | FDA decision on Zipalertinib, February 27, 2027 | Into 2029 |  |
-| [Apnimed (APMD)](https://newscience.ac/biotech-catalyst-calendar/apnimed) | FDA decision on AD109, February 28, 2027 | Into the second quarter of 2028 | Went public on July 30, 2026 at $16.00 a share. By November 27, 2026 the share fell 4.3%. Its earlier owners are bound not to sell until January 26, 2027 |
+| [Apnimed (APMD)](https://newscience.ac/biotech-catalyst-calendar/apnimed) | FDA decision on AD109, February 28, 2027 | Into the second quarter of 2028 | Went public on July 30, 2026 at $16.00 a share. By December 11, 2026 the share rose 3.7%. Its earlier owners are bound not to sell until January 26, 2027 |
 | [argenx (ARGX)](https://newscience.ac/biotech-catalyst-calendar/argenx) | FDA decision on Vyvgart (efgartigimod alfa), February 2027 | no time given |  |
 | [BioMarin Pharmaceutical (BMRN)](https://newscience.ac/biotech-catalyst-calendar/biomarin-pharmaceutical) | FDA decision on Voxzogo (vosoritide), February 28, 2027 | no time given | Failed trial: BMN 401 for ENPP1 deficiency, a rare bone disease of children, Phase 3, told in May 2026; Held by 15 specialist funds |
 | [Palvella Therapeutics (PVLA)](https://newscience.ac/biotech-catalyst-calendar/palvella-therapeutics) | FDA decision on Qtorin (rapamycin), February 28, 2027 | no time given |  |
@@ -56,7 +56,7 @@ Most stock screeners sort by price and revenue. A young drug company has no reve
 | [Harmony Biosciences (HRMY)](https://newscience.ac/biotech-catalyst-calendar/harmony-biosciences) | FDA decision on Pitolisant GR, April 1, 2027 | no time given |  |
 | [Inhibrx Biosciences (INBX)](https://newscience.ac/biotech-catalyst-calendar/inhibrx-biosciences) | FDA decision on Ozekibart, April 14, 2027 | no time given |  |
 | [Jazz Pharmaceuticals (JAZZ)](https://newscience.ac/biotech-catalyst-calendar/jazz-pharmaceuticals) | FDA decision on Cannabidiol capsule, April 16, 2027 | no time given |  |
-| [Organogenesis (ORGO)](https://newscience.ac/biotech-catalyst-calendar/organogenesis) | FDA decision on ReNu (azimplacel), April 24, 2027 | no time given |  |
+| [Organogenesis (ORGO)](https://newscience.ac/biotech-catalyst-calendar/organogenesis) | FDA decision on ReNu (azimplacel), April 24, 2027 | no time given | Must get its share price back to $1 by June 28, 2027 |
 | [Immunome (IMNM)](https://newscience.ac/biotech-catalyst-calendar/immunome) | FDA decision on Varegacestat, April 28, 2027 | Into 2028 |  |
 | [United Therapeutics (UTHR)](https://newscience.ac/biotech-catalyst-calendar/united-therapeutics) | FDA decision on Tyvaso (treprostinil), April 2027 | no time given | Held by 19 specialist funds |
 | [uniQure (QURE)](https://newscience.ac/biotech-catalyst-calendar/uniqure) | FDA decision on AMT-130, May 1, 2027 | Into 2030 | Held by 16 specialist funds |
@@ -96,15 +96,16 @@ Most stock screeners sort by price and revenue. A young drug company has no reve
 | [EyePoint (EYPT)](https://newscience.ac/biotech-catalyst-calendar/eyepoint) | Phase 3 results of DURAVYU, fourth quarter of 2027 | Into the end of the third quarter of 2027 | Failed trial: Duravyu for wet age-related macular degeneration, an eye disease, Phase 3, told in October 2026, and 1 more |
 | [Cognition Therapeutics (CGTX)](https://newscience.ac/biotech-catalyst-calendar/cognition-therapeutics) | Phase 2 results of zervimesine, second half of 2027 | Into the fourth quarter of 2027 | Must get its share price back to $1 by May 3, 2027 |
 
-## Biotech penny stocks with catalysts in 2027: 9 companies under a $1 warning with news ahead
+## Biotech penny stocks with catalysts in 2027: 10 companies under a $1 warning with news ahead
 
-**9 companies that Nasdaq or the NYSE warned about a share price under $1 have an FDA decision or a trial result coming.** Each has a day by which its share has to be back at $1. Good news can lift the price before then, and so can a reverse split.
+**10 companies that Nasdaq or the NYSE warned about a share price under $1 have an FDA decision or a trial result coming.** Each has a day by which its share has to be back at $1. Good news can lift the price before then, and so can a reverse split.
 [This question on a page of its own](https://github.com/founden-bot/biotech-stock-screener/releases/tag/penny-stocks-with-catalysts).
 
 | Company | Next | Money lasts | The warning |
 |---|---|---|---|
 | [Biomea Fusion (BMEA)](https://newscience.ac/biotech-catalyst-calendar/biomea-fusion) | Phase 2 results of icovamenib, first quarter of 2027 | Into the second quarter of 2027 | Must get its share price back to $1 by June 1, 2027 |
 | [Ocugen (OCGN)](https://newscience.ac/biotech-catalyst-calendar/ocugen) | Phase 3 results of OCU400, first quarter of 2027 | Into 2028 | Must get its share price back to $1 by May 18, 2027 |
+| [Organogenesis (ORGO)](https://newscience.ac/biotech-catalyst-calendar/organogenesis) | FDA decision on ReNu (azimplacel), April 24, 2027 | no time given | Must get its share price back to $1 by June 28, 2027 |
 | [Coherus Oncology (CHRS)](https://newscience.ac/biotech-catalyst-calendar/coherus-oncology) | Phase 2 results of casdozokitug, first half of 2027 | no time given | Must get its share price back to $1 by June 9, 2027 |
 | [Biofrontera (BFRI)](https://newscience.ac/biotech-catalyst-calendar/biofrontera) | FDA decision on Ameluz (aminolevulinic acid), August 5, 2027 | no time given | Must get its share price back to $1 by May 17, 2027 |
 | [Daré Bioscience (DARE)](https://newscience.ac/biotech-catalyst-calendar/dare-bioscience) | Phase 3 results of Ovaprene, middle of 2027 | no time given | Must get its share price back to $1 by March 29, 2027 |
@@ -130,14 +131,14 @@ Most stock screeners sort by price and revenue. A young drug company has no reve
 | [Ocugen (OCGN)](https://newscience.ac/biotech-catalyst-calendar/ocugen) | Phase 3 results of OCU400, first quarter of 2027 | Into 2028 | Must get its share price back to $1 by May 18, 2027 |
 | [Vir Biotechnology (VIR)](https://newscience.ac/biotech-catalyst-calendar/vir-biotechnology) | Phase 2b results of elebsiran and tobevibart, first quarter of 2027 | Into the second half of 2028 |  |
 | [4D Molecular Therapeutics (FDMT)](https://newscience.ac/biotech-catalyst-calendar/4d-molecular-therapeutics) | Phase 3 results of 4D-150, second quarter of 2027 | Into the second half of 2028 |  |
-| [Braveheart Bio (BRVE)](https://newscience.ac/biotech-catalyst-calendar/braveheart-bio) | Phase 3 results of HRS-1893, first half of 2027 | Into 2029 | Went public on August 5, 2026 at $18.00 a share. By November 27, 2026 the share rose 32%. Its earlier owners are bound not to sell until February 1, 2027 |
-| [Eikon Therapeutics (EIKN)](https://newscience.ac/biotech-catalyst-calendar/eikon-therapeutics) | Phase 2/3 results of EIK1001, first half of 2027 | Into the first quarter of 2028 | Went public on February 4, 2026 at $18.00 a share. By November 24, 2026 the share fell 69%. Its earlier owners were bound not to sell until August 3, 2026 |
+| [Braveheart Bio (BRVE)](https://newscience.ac/biotech-catalyst-calendar/braveheart-bio) | Phase 3 results of HRS-1893, first half of 2027 | Into 2029 | Went public on August 5, 2026 at $18.00 a share. By December 11, 2026 the share rose 53%. Its earlier owners are bound not to sell until February 1, 2027 |
+| [Eikon Therapeutics (EIKN)](https://newscience.ac/biotech-catalyst-calendar/eikon-therapeutics) | Phase 2/3 results of EIK1001, first half of 2027 | Into the first quarter of 2028 | Went public on February 4, 2026 at $18.00 a share. By December 4, 2026 the share fell 68%. Its earlier owners were bound not to sell until August 3, 2026 |
 | [LB Pharmaceuticals (LBRX)](https://newscience.ac/biotech-catalyst-calendar/lb-pharmaceuticals) | Phase 3 results of LB-102, first half of 2027 | Beyond the second quarter of 2029 | Held by 15 specialist funds |
 | [Quoin Pharmaceuticals (QNRX)](https://newscience.ac/biotech-catalyst-calendar/quoin-pharmaceuticals) | Phase 2/3 results of QRX003, second quarter of 2027 | Into 2028 |  |
 | [Taysha Gene Therapies (TSHA)](https://newscience.ac/biotech-catalyst-calendar/taysha-gene-therapies) | Phase 3 results of TSHA-102, first half of 2027 | Into the second half of 2028 | Held by 16 specialist funds |
 | [Veradermics (MANE)](https://newscience.ac/biotech-catalyst-calendar/veradermics) | Phase 2/3 results of VDPHL01, first half of 2027 | Into 2030 | Went public on February 3, 2026 at $17.00 a share. By November 16, 2026 the share rose 653%. Its earlier owners were bound not to sell until August 2, 2026 |
 | [Vor Bio (VOR)](https://newscience.ac/biotech-catalyst-calendar/vor-bio) | Phase 3 results of telitacicept, first half of 2027 | Into early 2029 | Held by 15 specialist funds |
-| [ADARx (ADRX)](https://newscience.ac/biotech-catalyst-calendar/adarx) | Phase 2 results of Agazisiran, middle of 2027 | Into 2030 | Went public on September 24, 2026 at $17.00 a share. By November 27, 2026 the share fell 18%. Its earlier owners are bound not to sell until March 23, 2027; Held by 17 specialist funds |
+| [ADARx (ADRX)](https://newscience.ac/biotech-catalyst-calendar/adarx) | Phase 2 results of Agazisiran, middle of 2027 | Into 2030 | Went public on September 24, 2026 at $17.00 a share. By December 11, 2026 the share fell 19%. Its earlier owners are bound not to sell until March 23, 2027; Held by 17 specialist funds |
 | [Bicara Therapeutics (BCAX)](https://newscience.ac/biotech-catalyst-calendar/bicara-therapeutics) | Phase 2/3 results of ficerafusp alfa, middle of 2027 | Into the first half of 2029 |  |
 | [Annexon (ANNX)](https://newscience.ac/biotech-catalyst-calendar/annexon) | Phase 3 results of vonaprument, third quarter of 2027 | Into 2028 |  |
 | [Stoke Therapeutics (STOK)](https://newscience.ac/biotech-catalyst-calendar/stoke-therapeutics) | Phase 3 results of zorevunersen, third quarter of 2027 | Into early 2028 | Held by 18 specialist funds |
@@ -145,7 +146,7 @@ Most stock screeners sort by price and revenue. A young drug company has no reve
 | [Cabaletta Bio (CABA)](https://newscience.ac/biotech-catalyst-calendar/cabaletta-bio) | Phase 2/3 results of rese-cel, second half of 2027 | Into the first quarter of 2028 |  |
 | [Definium Therapeutics (DFTX)](https://newscience.ac/biotech-catalyst-calendar/definium-therapeutics) | Phase 3 results of DT120 ODT, some time in 2027 | Into 2030 | Held by 18 specialist funds |
 | [Dianthus Therapeutics (DNTH)](https://newscience.ac/biotech-catalyst-calendar/dianthus-therapeutics) | Phase 3 results of claseprubart, by the end of 2027 | Into 2030 | Held by 22 specialist funds |
-| [Latigo Biotherapeutics (LTGO)](https://newscience.ac/biotech-catalyst-calendar/latigo-biotherapeutics) | Phase 2 results of LTG-321, second half of 2027 | Into 2029 | Went public on August 6, 2026 at $18.00 a share. By November 24, 2026 the share fell 23%. Its earlier owners are bound not to sell until February 2, 2027 |
+| [Latigo Biotherapeutics (LTGO)](https://newscience.ac/biotech-catalyst-calendar/latigo-biotherapeutics) | Phase 2 results of LTG-321, second half of 2027 | Into 2029 | Went public on August 6, 2026 at $18.00 a share. By December 11, 2026 the share fell 35%. Its earlier owners are bound not to sell until February 2, 2027 |
 | [Neurogene (NGNE)](https://newscience.ac/biotech-catalyst-calendar/neurogene) | Phase 3 results of NGN-401, second half of 2027 | Into the first quarter of 2029 |  |
 | [Opus Genetics (IRD)](https://newscience.ac/biotech-catalyst-calendar/opus-genetics) | Phase 3 results of OPGx-LCA5, by the end of 2027 | Into 2029 |  |
 | [Sagimet Biosciences (SGMT)](https://newscience.ac/biotech-catalyst-calendar/sagimet-biosciences) | Phase 3 results of denifanstat, second half of 2027 | Through mid-2029 |  |
@@ -212,7 +213,7 @@ Most stock screeners sort by price and revenue. A young drug company has no reve
 | [Neumora Therapeutics (NMRA)](https://newscience.ac/biotech-catalyst-calendar/neumora-therapeutics) | none dated that we found | no time given | navacaprant for depression (major depressive disorder), Phase 3, told in June 2026, and 1 more |
 | [Novartis (NVS)](https://newscience.ac/biotech-catalyst-calendar/novartis) | none dated that we found | no time given | ianalumab for low blood platelets (immune thrombocytopenia), first treatment, Phase 3, told in December 2026, and 3 more |
 | [NovoCure (NVCR)](https://newscience.ac/biotech-catalyst-calendar/novocure) | none dated that we found | no time given | Tumor Treating Fields (a device worn on the head) for newly found brain cancer (glioblastoma), Phase 3, told in June 2026 |
-| [Oculis (OCS)](https://newscience.ac/biotech-catalyst-calendar/oculis) | none dated that we found | Into the second half of 2029 | OCS-01 eye drops for swelling of the retina from diabetes (diabetic macular edema), Phase 3, told in May 2026, and 1 more |
+| [Oculis (OCS)](https://newscience.ac/biotech-catalyst-calendar/oculis) | none dated that we found | Into the second half of 2029 | licaminlimab for dry eye disease, Phase 2/3, told in December 2026, and 2 more |
 | [Pfizer (PFE)](https://newscience.ac/biotech-catalyst-calendar/pfizer) | none dated that we found | no time given | sigvotatug vedotin for lung cancer after earlier treatment (non-squamous non-small cell), Phase 3, told in June 2026, and 1 more |
 | [Quince Therapeutics (QNCX)](https://newscience.ac/biotech-catalyst-calendar/quince-therapeutics) | none dated that we found | no time given | eDSP for ataxia-telangiectasia, a rare childhood disease, Phase 3, told in January 2026 |
 | [Rhythm Pharmaceuticals (RYTM)](https://newscience.ac/biotech-catalyst-calendar/rhythm-pharmaceuticals) | none dated that we found | At least 24 months | setmelanotide for obesity from rare gene changes (MC4R pathway diseases), Phase 3, told in March 2026 |
@@ -225,4 +226,4 @@ Most stock screeners sort by price and revenue. A young drug company has no reve
 
 Each company's page has the source of every line: its own announcement, its filing with the US markets regulator (the SEC) or the official trial registry. The lists behind it: [FDA decision dates](https://newscience.ac/pdufa-calendar), [expected trial results](https://newscience.ac/expected-trial-results), [how long the cash lasts](https://newscience.ac/biotech-cash-runway), [exchange warnings](https://newscience.ac/biotech-delisting-notices), [failed trials](https://newscience.ac/failed-clinical-trials-2026).
 
-As of December 30, 2026. Made by [NewScience](https://newscience.ac). A mistake? Open an issue here with the page that shows it, and we correct it the same day. Text and tables: CC BY 4.0. This is not investment advice.
+As of January 1, 2027. Made by [NewScience](https://newscience.ac). A mistake? Open an issue here with the page that shows it, and we correct it the same day. Text and tables: CC BY 4.0. This is not investment advice.
